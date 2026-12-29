@@ -17,9 +17,14 @@ A deep learning project investigating harmonic feature extraction for brain MRI 
 - Achieved 66.78% mean macro F1 on 295 held-out test images.
 - Implemented multi-model inference with FastAPI and Grad-CAM.
 
-### US Visa Prediction — MLOps
+### [EasyVisa — US Visa Prediction](https://github.com/shubh-2006/US-Visa-MLOPS-Production-Ready-Project)
 
-An end-to-end machine learning project for predicting US visa certification outcomes. Currently undergoing testing and repository refinement.
+An end-to-end machine learning and MLOps project for predicting historical US visa certification outcomes.
+
+- Implemented a modular pipeline for data ingestion, validation, transformation, and model training.
+- Evaluated multiple machine learning models through reproducible experiments.
+- Integrated AWS S3 for model artifact management.
+- Built a FastAPI prediction interface and containerized the application using Docker.
 
 ### PoisonTrace — In Development
 
